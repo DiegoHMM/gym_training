@@ -9,6 +9,16 @@ window.PLAN = {
     name: "Treino A",
     items: [
       { type: "warmup", min: 5 },
+      // Pliometria: sem carga (seed null), antes dos pesos. Após 2–3 semanas, passar para 3 séries e tirar 1 da panturrilha.
+      { type: "slot", id: "A-plio-caixote", sets: 2, reps: [4, 5], rest: 75, min: 3,
+        note: "Pliometria, sem carga. Aterrisse macio e desça do caixote andando.",
+        variants: [{ ex: "salto-caixote", name: "Salto no caixote", seed: null }] },
+      { type: "slot", id: "A-plio-vertical", sets: 2, reps: [4, 5], rest: 75, min: 3,
+        note: "Pliometria, sem carga. Altura máxima; pare se o salto perder altura.",
+        variants: [{ ex: "salto-vertical", name: "Salto vertical com contramovimento", seed: null }] },
+      { type: "slot", id: "A-plio-pogo", sets: 2, reps: [12, 15], rest: 60, min: 2,
+        note: "Pliometria, sem carga. Saltitos rápidos de tornozelo, joelho quase estendido.",
+        variants: [{ ex: "pogo-jumps", name: "Pogo jumps", seed: null }] },
       { type: "slot", id: "A-agachamento", warm: "2", sets: 3, reps: [6, 8], rest: 120, min: 11,
         variants: [
           { ex: "agachamento-livre", name: "Agachamento livre", seed: 20 },
@@ -58,6 +68,16 @@ window.PLAN = {
     name: "Treino C",
     items: [
       { type: "warmup", min: 5 },
+      // Pliometria: sem carga (seed null), antes dos pesos. Após 2–3 semanas, passar para 3 séries (menos nos unilaterais).
+      { type: "slot", id: "C-plio-horizontal", sets: 2, reps: [3, 4], rest: 75, min: 3,
+        note: "Pliometria, sem carga. Aterrisse parado, joelho alinhado ao pé.",
+        variants: [{ ex: "salto-horizontal", name: "Salto horizontal", seed: null }] },
+      { type: "slot", id: "C-plio-skater", sets: 2, reps: [4, 5], rest: 75, min: 4,
+        note: "Pliometria, sem carga. Reps por lado.",
+        variants: [{ ex: "skater-jumps", name: "Skater jumps", seed: null }] },
+      { type: "slot", id: "C-plio-unilateral", sets: 2, reps: [4, 5], rest: 75, min: 3,
+        note: "Pliometria, sem carga. Saltos curtos para a frente, reps por perna.",
+        variants: [{ ex: "salto-unilateral", name: "Saltos unilaterais curtos", seed: null }] },
       { type: "slot", id: "C-legpress", warm: "2", sets: 3, reps: [10, 12], rest: 90, min: 9,
         variants: [{ ex: "leg-press-45", name: "Leg press 45°", seed: 110 }] },
       { type: "slot", id: "C-supino", warm: "1", sets: 3, reps: [10, 12], rest: 90, min: 7,
